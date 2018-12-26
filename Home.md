@@ -1,5 +1,3 @@
-Androidアプリ　かいせんどん
-
 これは[かいせんどん](https://play.google.com/store/apps/details?id=io.github.takusan23.kaisendon)のドキュメントだよ
 Androidアプリを作るのが初めてだしそもそもプログラミング初心者だからバグあっても直せるかは不明
 
