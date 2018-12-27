@@ -41,3 +41,15 @@ Heads Up通知を使うために、**重要度を一番高く**設定してい�
 <img src="https://github.com/takusan23/Kaisendon/wiki/images/notification_tl/head_up.png" width="300">
 
 
+# お気に入りする
+Action Buttonに**お気に入り**がありますので選択するとお気に入り登録が可能です。
+
+# トゥートする
+Action Buttonに今なにしてる？がありますので選択してもらうと入力できそうな画面が出ると思います。  
+
+
+そこでトゥートしたい内容を入力して紙飛行機マーク？(もしくはIMEの改行ボタン)を押すと投稿されます。
+
+<img src="https://github.com/takusan23/Kaisendon/wiki/images/notification_tl/direct_reply_1.png" width="300">
+
+<img src="https://github.com/takusan23/Kaisendon/wiki/images/notification_tl/direct_reply_2.png" width="300">
