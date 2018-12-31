@@ -6,3 +6,6 @@ Androidアプリを作るのが初めてだしそもそもプログラミング�
 ソースコードは[ここ](https://github.com/takusan23/Kaisendon)
 
 独自機能を中心に書くつもり
+
+
+<a rel="me" href="https://friends.nico/@takusan_23">Mastodon</a>
