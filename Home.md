@@ -6,4 +6,3 @@ Androidアプリを作るのが初めてだしそもそもプログラミング�
 ソースコードは[ここ](https://github.com/takusan23/Kaisendon)
 
 独自機能を中心に書くつもり
-
