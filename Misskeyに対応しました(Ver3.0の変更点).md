@@ -5,7 +5,8 @@
 ## Misskeyに一部対応しました！！！
 <img src="https://github.com/takusan23/Kaisendon/wiki/images/misskey/misskey_2.png" width="300"> 
 <img src="https://github.com/takusan23/Kaisendon/wiki/images/misskey/misskey_3.png" width="300">
- <img src="https://github.com/takusan23/Kaisendon/wiki/images/misskey/misskey_4.png" width="300"> 
+<img src="https://github.com/takusan23/Kaisendon/wiki/images/misskey/misskey_4.png" width="300"> 
+<img src="https://github.com/takusan23/Kaisendon/wiki/images/misskey/misskey_5.png" width="300"> 
  
 ### できること
 TL閲覧  
