@@ -1,6 +1,8 @@
 # かいせんどん Ver4.0で変わったところ
 ドキュメント編集遅れてごめんて
 
+<img src="https://github.com/takusan23/Kaisendon/wiki/images/var_4/var_4_tl.png" width="300"> 
+
 変更点
 - タイムラインのUIを変更。
   - カードビューになった。
