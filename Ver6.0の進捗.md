@@ -31,4 +31,3 @@
 ## 外観関係ない変更点
 - Support LibraryからAndroid Xへ移行しました。
   - Android 10にはない
-- 
