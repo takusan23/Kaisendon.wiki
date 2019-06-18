@@ -7,4 +7,4 @@ Androidアプリを作るのが初めてだしそもそもプログラミング�
 
 独自機能を中心に書くつもり
 
-![Test](https://media.best-friends.chat/accounts/avatars/000/020/498/static/bc0bd14abb0bb063.png)
+<img src="https://media.best-friends.chat/accounts/avatars/000/020/498/static/bc0bd14abb0bb063.png" width="300"> 
